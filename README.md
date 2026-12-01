@@ -1,4 +1,4 @@
-# Destiny 2 Code Vault 🔐
+# Destiny 2 Code Vault
 
 [![Destiny 2](https://img.shields.io/badge/Destiny%202-Code%20Vault-7b68ee?style=for-the-badge)](https://www.bungie.net/7/en/Destiny)
 [![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react)](https://react.dev)
@@ -14,7 +14,7 @@ A privacy-focused Destiny 2 emblem code finder. The catalogue is reconciled agai
   <img src="docs/screenshots/hero.png" alt="Destiny 2 Code Vault at night: the Moon and a meteor over the Earth limb" width="960" />
 </p>
 
-## ✨ Features
+## Features
 
 - **🔍 Curated Catalogue**: 79 hand-verified codes: 49 D2 emblems, 10 D2 cosmetics, 14 Destiny 1, 6 restricted/expired
 - **🖼️ Official Emblem Previews**: Displays high-quality images directly from Bungie's CDN
@@ -25,7 +25,7 @@ A privacy-focused Destiny 2 emblem code finder. The catalogue is reconciled agai
 - **🌙 Theme Support**: Dark, OLED, and Light modes
 - **✨ Visual Effects**: Shooting stars, particle effects, and emblem shine animations
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -58,7 +58,7 @@ npm run build
 npm run preview
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 destiny-code-finder/
@@ -85,7 +85,7 @@ destiny-code-finder/
 └── package.json
 ```
 
-## 🛠️ Available Scripts
+## Available Scripts
 
 | Command | Description |
 |---------|-------------|
@@ -142,7 +142,7 @@ The scrape scripts require a Bungie API key (free):
 BUNGIE_API_KEY=your_key npm run scrape:emblems
 ```
 
-## 🐳 Docker
+## Docker
 
 ### Build and Run
 
@@ -169,7 +169,7 @@ services:
       - no-new-privileges:true
 ```
 
-## 🎯 Data Sources
+## Data Sources
 
 The app aggregates emblem codes from multiple sources:
 
@@ -180,7 +180,7 @@ The app aggregates emblem codes from multiple sources:
 | **Bungie API** | Official emblem images and metadata |
 | **Curated List** | 49 D2 emblems + cosmetics, D1, and restricted codes |
 
-## 🎨 Design System
+## Design System
 
 The UI features a NASA-inspired "Deep Space" theme:
 
@@ -198,7 +198,7 @@ The UI features a NASA-inspired "Deep Space" theme:
 - 🔷 **Stasis**: Ice Blue (`#38bdf8`)
 - 🟢 **Strand**: Green (`#22c55e`)
 
-## 🔒 Privacy
+## Privacy
 
 Code Vault is built with privacy as a core principle:
 
@@ -209,31 +209,23 @@ Code Vault is built with privacy as a core principle:
 - ✅ Catalogue data stays in your browser
 - ✅ Open source and auditable
 
-See our [Privacy Policy](/privacy) for complete details.
+See our [Privacy Policy](https://manaiakalani.github.io/destiny-code-finder/?/privacy) for complete details.
 
-## 🤝 Contributing
+## Contributing
 
-Contributions are welcome! Please read our [Contributing Guidelines](CONTRIBUTING.md) before submitting a pull request.
+Contributions are welcome. Please read the [Contributing Guidelines](CONTRIBUTING.md) before opening a pull request.
 
-### Quick Contribution Guide
+## License
 
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## ⚠️ Disclaimer
+## Disclaimer
 
 This project is not affiliated with, endorsed by, or connected to Bungie, Inc. Destiny 2, the Destiny Logo, and related marks are trademarks of Bungie, Inc.
 
 Emblem codes are aggregated from publicly available community sources. Always verify codes at the [official Bungie redemption site](https://www.bungie.net/7/en/Codes/Redeem) before use.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - [Bungie](https://www.bungie.net) for creating Destiny 2
 - [Blueberries.gg](https://www.blueberries.gg) for maintaining emblem databases
@@ -252,7 +244,4 @@ Emblem codes are aggregated from publicly available community sources. Always ve
 
 ---
 
-Made with ♥ in Seattle, WA for the Destiny 2 community
-
 **Eyes up, Guardian.** 👁️
-

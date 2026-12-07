@@ -1,18 +1,32 @@
-# Destiny 2 Code Vault
-
-[![Destiny 2](https://img.shields.io/badge/Destiny%202-Code%20Vault-7b68ee?style=for-the-badge)](https://www.bungie.net/7/en/Destiny)
-[![React](https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react)](https://react.dev)
-[![TypeScript](https://img.shields.io/badge/TypeScript-6-3178c6?style=flat-square&logo=typescript)](https://www.typescriptlang.org)
-[![Vite](https://img.shields.io/badge/Vite-8-646cff?style=flat-square&logo=vite)](https://vitejs.dev)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-
-**Live:** [manaiakalani.github.io/destiny-code-finder](https://manaiakalani.github.io/destiny-code-finder/)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/logo-dark.svg" />
+    <img src="docs/assets/logo-light.svg" alt="Destiny 2 Code Vault logo" width="80" />
+  </picture>
+  <h1>Destiny 2 Code Vault</h1>
+  <p><strong>Verified Destiny 2 emblem codes in one private vault.</strong></p>
+  <p>
+    <a href="https://www.bungie.net/7/en/Destiny"><img src="https://img.shields.io/badge/Destiny%202-Code%20Vault-7b68ee?style=for-the-badge" alt="Destiny 2" /></a>
+    <a href="https://react.dev"><img src="https://img.shields.io/badge/React-19-61dafb?style=flat-square&logo=react" alt="React 19" /></a>
+    <a href="https://www.typescriptlang.org"><img src="https://img.shields.io/badge/TypeScript-6-3178c6?style=flat-square&logo=typescript" alt="TypeScript 6" /></a>
+    <a href="https://vitejs.dev"><img src="https://img.shields.io/badge/Vite-8-646cff?style=flat-square&logo=vite" alt="Vite 8" /></a>
+    <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green?style=flat-square" alt="MIT License" /></a>
+  </p>
+  <p>
+    <a href="https://manaiakalani.github.io/destiny-code-finder/">Live site</a> &middot;
+    <a href="#features">Features</a> &middot;
+    <a href="#quick-start">Quick start</a> &middot;
+    <a href="#data-sources">Data sources</a> &middot;
+    <a href="#privacy">Privacy</a> &middot;
+    <a href="#contributing">Contributing</a>
+  </p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/hero-dark.png" />
+    <img src="docs/screenshots/hero-light.png" alt="Destiny 2 Code Vault at night: the Moon and a meteor over the Earth limb" width="960" />
+  </picture>
+</div>
 
 A privacy-focused Destiny 2 emblem code finder. The catalogue is reconciled against [Destiny Emblem Collector](https://destinyemblemcollector.com/availability/universalcode): **49 universal Destiny 2 emblems** (including the July 2026 Bungie Day set), plus cosmetics, Destiny 1 codes labelled separately, and restricted/expired entries.
-
-<p align="center">
-  <img src="docs/screenshots/hero.png" alt="Destiny 2 Code Vault at night: the Moon and a meteor over the Earth limb" width="960" />
-</p>
 
 ## Features
 
@@ -60,6 +74,9 @@ npm run preview
 
 ## Project Structure
 
+<details>
+<summary><strong>Show the folder layout</strong></summary>
+
 ```
 destiny-code-finder/
 ├── .github/
@@ -85,7 +102,12 @@ destiny-code-finder/
 └── package.json
 ```
 
+</details>
+
 ## Available Scripts
+
+<details>
+<summary><strong>Show all 12 npm scripts</strong></summary>
 
 | Command | Description |
 |---------|-------------|
@@ -101,6 +123,8 @@ destiny-code-finder/
 | `npm run discover:codes` | Report community codes missing from the catalogue |
 | `npm run scrape:emblems` | Fetch latest emblem data from Bungie API |
 | `npm run download:emblems` | Download and cache emblem images |
+
+</details>
 
 ### End-to-End Tests
 
@@ -156,6 +180,9 @@ docker run -p 8080:8080 destiny-code-vault
 
 ### Docker Compose
 
+<details>
+<summary><strong>Show the compose file</strong></summary>
+
 ```yaml
 version: '3.8'
 services:
@@ -168,6 +195,8 @@ services:
     security_opt:
       - no-new-privileges:true
 ```
+
+</details>
 
 ## Data Sources
 
@@ -236,11 +265,16 @@ Emblem codes are aggregated from publicly available community sources. Always ve
 
 ## Updates
 
+<details>
+<summary><strong>Show the changelog</strong></summary>
+
 **November 2026.** The page is the Tower at night: the Moon over an Earth limb, stars, and the occasional meteor. The cards keep the glitch codes. Light mode is a dusk slate, and the hero stays night. A phone shows the catalogue before the sky. About opens on the night page, at the title. About, Privacy, and a missing page share the footer. Visit counts are on again. The list was last checked on 19 November 2026.
 
 **August 2026.** The catalogue matches Destiny Emblem Collector, including the Bungie Day emblems. Destiny 1 codes are labelled on their own. Redeem opens as a normal link.
 
 **Earlier.** Emblem names were corrected against the public lists, codes that were never universal were dropped, and Add Code accepts only the Bungie character set.
+
+</details>
 
 ---
 

@@ -259,7 +259,7 @@ Emblem codes are aggregated from publicly available community sources. Always ve
 - [Bungie](https://www.bungie.net) for creating Destiny 2
 - [Blueberries.gg](https://www.blueberries.gg) for maintaining emblem databases
 - [Destiny Emblem Collector](https://destinyemblemcollector.com) for the authoritative universal code list
-- [Mijago's Rewards](https://rewards.mijago.net) for cross-referenced emblem data
+- Mijago's Rewards for cross-referenced emblem data
 - The Destiny 2 Reddit community for sharing codes
 - All Guardians who contribute to keeping the community informed
 

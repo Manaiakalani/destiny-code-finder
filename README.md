@@ -80,14 +80,21 @@ npm run preview
 ```
 destiny-code-finder/
 ├── .github/
-│   └── workflows/         # GitHub Actions CI/CD
+│   └── workflows/         # GitHub Actions: CI, deploy, weekly code discovery
+├── docs/
+│   ├── assets/            # README logos
+│   └── screenshots/       # Hero screenshots
 ├── public/
 │   ├── data/
 │   │   └── emblems.json   # Emblem database (1000+ emblems)
 │   └── emblems/           # Cached emblem images
 ├── scripts/
 │   ├── scrape-emblems.js  # Bungie manifest scraper
-│   └── download-emblems.js # Image downloader
+│   ├── download-emblems.js # Image downloader
+│   ├── discover-codes.mjs # Community code discovery report
+│   └── verify-catalogue-parity.mjs # Catalogue/database parity check
+├── tests/
+│   └── e2e/               # Playwright specs (UI, storage rescue/migration)
 ├── src/
 │   ├── components/        # React components
 │   │   ├── ui/            # Base UI components
@@ -138,6 +145,14 @@ npx playwright install --with-deps chromium   # first run only
 npm run test:e2e
 ```
 
+CI (`.github/workflows/ci.yml`) runs `lint`, `typecheck`, `verify:catalogue`, `audit:ci`,
+`build`, and the Playwright suite on every pull request. You can run the same checks
+locally before opening one:
+
+```bash
+npm run lint && npm run typecheck && npm run verify:catalogue && npm run build
+```
+
 ### Discovering New Codes
 
 `npm run discover:codes` checks community sources for emblem codes that are not yet
@@ -166,6 +181,17 @@ The scrape scripts require a Bungie API key (free):
 BUNGIE_API_KEY=your_key npm run scrape:emblems
 ```
 
+### Environment Variables
+
+None of these are needed to run the app itself — only the optional scripts read
+them, from the process environment (see `.env.example` for a template).
+
+| Variable | Required by | Description |
+|----------|-------------|-------------|
+| `BUNGIE_API_KEY` | `scrape:emblems`, `download:emblems` | Free API key from [bungie.net/en/Application](https://www.bungie.net/en/Application) |
+| `REDDIT_CLIENT_ID` | `discover:codes` (optional) | Enables the Reddit source; create a "script" app at [reddit.com/prefs/apps](https://www.reddit.com/prefs/apps) |
+| `REDDIT_CLIENT_SECRET` | `discover:codes` (optional) | Paired secret for the Reddit app above |
+
 ## Docker
 
 ### Build and Run
@@ -183,17 +209,15 @@ docker run -p 8080:8080 destiny-code-vault
 <details>
 <summary><strong>Show the compose file</strong></summary>
 
-```yaml
-version: '3.8'
-services:
-  destiny-code-vault:
-    build: .
-    ports:
-      - "8080:8080"
-    restart: unless-stopped
-    read_only: true
-    security_opt:
-      - no-new-privileges:true
+The checked-in `docker-compose.yml` serves the production build on port **80** and
+includes a `dev` profile for hot reload:
+
+```bash
+# Production build on http://localhost
+docker compose up -d --build
+
+# Development server with hot reload on http://localhost:8080
+docker compose --profile dev up
 ```
 
 </details>

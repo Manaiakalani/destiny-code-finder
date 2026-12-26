@@ -39,6 +39,15 @@ A privacy-focused Destiny 2 emblem code finder. The catalogue is reconciled agai
 - **🌙 Theme Support**: Dark, OLED, and Light modes
 - **✨ Visual Effects**: Shooting stars, particle effects, and emblem shine animations
 
+## Tech Stack
+
+- **Framework:** React 19 + TypeScript 6, built with Vite 8
+- **Styling:** Tailwind CSS 4 with a custom NASA-inspired "Deep Space" theme and Radix UI primitives
+- **3D / visuals:** Three.js via `@react-three/fiber` and `@react-three/drei` for the animated hero sky
+- **Routing:** React Router (GitHub Pages SPA with a 404 redirect shim)
+- **Testing & QA:** Playwright end-to-end specs, ESLint, TypeScript type-checking, catalogue parity script, triaged `npm audit` gate
+- **Hosting:** Static GitHub Pages deploy plus an optional Docker/nginx image
+
 ## Quick Start
 
 ### Prerequisites
